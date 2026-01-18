@@ -21,7 +21,6 @@
 .buy-text h1 {
   font-size: 64px;
   font-weight: 900;
-  /* line-height: 1.1; */
   margin-bottom: 20px;
 }
 
@@ -79,7 +78,6 @@
   width: 420px;
   height: 420px;
   border-radius: 50%;
-  /* background: linear-gradient(135deg, #6a11cb, #2575fc); */
   display: flex;
   align-items: center;
   justify-content: center;
@@ -90,6 +88,6 @@
   height: 360px;
   border-radius:50%;
   object-fit: cover;
-  box-shadow: 0 0 40px rgb(250, 137, 252); /* Glow with opacity */
+  box-shadow: 0 0 40px rgb(250, 137, 252); 
 }
 

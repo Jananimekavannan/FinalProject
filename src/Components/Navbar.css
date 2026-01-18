@@ -7,7 +7,6 @@
   color: white;
 }
 
-/* LEFT SIDE */
 .nav-left {
   display: flex;
   align-items: center;
@@ -24,7 +23,6 @@
   cursor: pointer;
 }
 
-/* SEARCH */
 .search-box {
   display: flex;
   align-items: center;
@@ -43,8 +41,6 @@
   color: rgb(0, 0, 0);
   width: 100%;
 }
-
-/* RIGHT SIDE */
 .nav-right {
   display: flex;
   align-items: center;
@@ -65,8 +61,6 @@
 .divider {
   color: #000000;
 }
-
-/* LOGIN BUTTON */
 .login-btn {
   background-color:#fd95ff;
   color: rgb(255, 255, 255);

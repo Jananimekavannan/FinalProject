@@ -1,4 +1,3 @@
-// src/Pages/Buy.jsx
 import "./Buy.css";
 import albumImage from "../assets/images/image1.png";
 
@@ -6,8 +5,6 @@ function Buy() {
   return (
     <div className="buy-hero">
       <div className="buy-content">
-
-        {/* LEFT TEXT */}
         <div className="buy-text">
           <h1>The ultimate album experience</h1>
           <p>

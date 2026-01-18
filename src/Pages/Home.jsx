@@ -4,7 +4,6 @@ import MusicCard from "../Components/MusicCard";
 function Home() {
   return (
     <div className="container">
-      {/* <h1 className="title">Discover Music</h1> */}
       <h1 className="title" style={{ color: "black" }}>
   Discover Music
 </h1>

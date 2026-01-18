@@ -1,11 +1,12 @@
 .music-card {
-  background:  #fd95ff;
-  color: rgb(255, 255, 255);
+  background: #fd95ff;
+  color: white;
   padding: 15px;
-  border-radius: 12px;
-  position: relative;
   width: 200px;
   text-align: center;
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
 }
 
 .album-img {
@@ -14,72 +15,41 @@
   object-fit: cover;
   border-radius: 10px;
   margin-bottom: 10px;
-}
-.music-card {
-    background:#fd95ff;
-}
-/* BLUR WHEN LOCKED
-.music-card.locked {
-  filter: blur(1px);
-  pointer-events: none;
-} */
-
-/* LOCK LAYER */
-.lock-overlay {
-  position: absolute;
-  inset: 0;
-  background: #fd95ff;
-  border-radius: 12px;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  z-index: 10;
-}
-
-.lock-overlay i {
-  font-size: 28px;
-  margin-bottom: 8px;
-  color: #fd95ff;
-}
-
-.buy-btn {
-  background:#fd95ff;
-  border: none;
-  padding: 8px 15px;
-  border-radius: 20px;
-  cursor: pointer;
-  color: black;
-}
-.music-card {
-  position: relative; /* ✅ make overlay absolute */
-  border-radius: 10px;
-  overflow: hidden;
-}
-
-.album-img {
-  width: 100%;
   display: block;
 }
 
 .lock-overlay {
   position: absolute;
-  inset: 0; /* covers entire card */
-  background:  rgba(41, 39, 41, 0.6);
-  backdrop-filter: blur(1px);
+  inset: 0;
+  background: rgba(41, 39, 41, 0.6);
+  backdrop-filter: blur(2px);
+  border-radius: 12px;
 
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
 
-  color: white;
-  font-size: 16px;
   z-index: 10;
 }
 
 .lock-icon {
   font-size: 32px;
   margin-bottom: 10px;
+  color: white;
 }
 
+.buy-btn {
+  background: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 20px;
+  cursor: pointer;
+  color: black;
+  font-weight: bold;
+}
+
+.buy-btn:hover {
+  background: black;
+  color: white;
+}

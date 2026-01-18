@@ -1,4 +1,3 @@
-// src/App.jsx
 import { Routes, Route } from "react-router-dom";
 import Navbar from "./Components/Navbar";
 import Home from "./Pages/Home";
@@ -17,7 +16,6 @@ function App() {
         <Route path="/signin" element={<SignIn />} />
         <Route path="/login" element={<Login />} />
         <Route path="/buy" element={<Buy />} />
-        {/* <Route path="/success" element={<Success />} /> Success page */}
       </Routes>
 
       <Footer />

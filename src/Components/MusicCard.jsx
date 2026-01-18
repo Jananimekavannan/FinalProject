@@ -38,24 +38,18 @@ const images = {
 };
 
 function MusicCard({ music }) {
-  const navigate = useNavigate(); // ✅ REQUIRED
+  const navigate = useNavigate(); 
 
   return (
     <div className="music-card">
-
-      {/* Album Image */}
       <img
         src={images[music.image]}
         alt={music.title}
         className="album-img"
       />
-
-      {/* Song Info */}
       <h3>{music.title}</h3>
       <p className="artist">{music.artist}</p>
       <p className="price">₹{music.price}</p>
-
-      {/* ✅ Buy Button */}
       <button
         className="buy-btn"
         onClick={() => navigate("/buy")}
