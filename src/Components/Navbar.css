@@ -1,0 +1,92 @@
+.spotify-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #ffffff;
+  padding: 10px 20px;
+  color: white;
+}
+
+/* LEFT SIDE */
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo {
+  font-size: 32px;
+  color: white;
+}
+
+.icon {
+  font-size: 22px;
+  cursor: pointer;
+}
+
+/* SEARCH */
+.search-box {
+  display: flex;
+  align-items: center;
+  background-color:#fd95ff ;
+  color: #000000;
+  padding: 8px 12px;
+  border-radius: 20px;
+  width: 260px;
+  gap: 8px;
+}
+
+.search-box input {
+  background: none;
+  border: none;
+  outline: none;
+  color: rgb(0, 0, 0);
+  width: 100%;
+}
+
+/* RIGHT SIDE */
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav-right a {
+  color: #000000;
+  text-decoration: none;
+  font-weight: 900;
+  font-size: 14px;
+}
+
+.nav-right a:hover {
+  color: #6b6b6b;
+}
+
+.divider {
+  color: #000000;
+}
+
+/* LOGIN BUTTON */
+.login-btn {
+  background-color:#fd95ff;
+  color: rgb(255, 255, 255);
+  padding: 8px 18px;
+  border-radius: 20px;
+  font-weight: bold;
+}
+.logo-img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: contain;
+}
+.logo-img1 {
+  width: 40px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: contain;
+}
+.search-box input::placeholder {
+  color: #000000;   
+  font-size: 14px;
+}
