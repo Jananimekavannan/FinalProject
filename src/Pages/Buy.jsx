@@ -1,48 +1,103 @@
+import { useState } from "react";
 import "./Buy.css";
-import albumImage from "../assets/images/image1.png";
 
 function Buy() {
+  const [paymentMethod, setPaymentMethod] = useState("upi");
+  const [upiId, setUpiId] = useState("");
+  const [cardNumber, setCardNumber] = useState("");
+  const [expiry, setExpiry] = useState("");
+  const [cvv, setCvv] = useState("");
+
+  const handlePayment = () => {
+    if (paymentMethod === "upi") {
+      alert(`Paying via UPI: ${upiId || "No UPI ID entered"}`);
+    } else {
+      alert(
+        `Paying via Card: ${cardNumber || "No card entered"}\nExpiry: ${expiry}\nCVV: ${cvv}`
+      );
+    }
+  };
+
   return (
-    <div className="buy-hero">
-      <div className="buy-content">
-        <div className="buy-text">
-          <h1>The ultimate album experience</h1>
-          <p>
-            Get unlimited access to this album.
-            High-quality audio. Download anytime.
-          </p>
+    <div className="buy-container">
+      <h1 className="checkout-title">Select Payment Method</h1>
 
-          <div className="buy-buttons">
-            <button className="primary-btn">
-              Buy Album for ₹199
-            </button>
-
-            <button className="secondary-btn">
-              View track list
-            </button>
-          </div>
-
-          <small className="note">
-            One-time payment · Lifetime access
-          </small>
+      <div className="payment-card">
+        {/* UPI Option */}
+        <div
+          className={`payment-option ${
+            paymentMethod === "upi" ? "active" : ""
+          }`}
+          onClick={() => setPaymentMethod("upi")}
+        >
+          <input
+            type="radio"
+            name="payment"
+            checked={paymentMethod === "upi"}
+            readOnly
+          />
+          <span>UPI (Enter your UPI ID)</span>
+          {paymentMethod === "upi" && (
+            <input
+              type="text"
+              placeholder="user@upi"
+              value={upiId}
+              onChange={(e) => setUpiId(e.target.value)}
+              className="upi-input"
+            />
+          )}
         </div>
 
-        <div className="buy-art">
-  <div className="circle">
-    <img
-      src={albumImage}
-      alt="Album Art"
-    />
-  </div>
-</div>
+        {/* Card Option */}
+        <div
+          className={`payment-option ${
+            paymentMethod === "card" ? "active" : ""
+          }`}
+          onClick={() => setPaymentMethod("card")}
+        >
+          <input
+            type="radio"
+            name="payment"
+            checked={paymentMethod === "card"}
+            readOnly
+          />
+          <span>Credit / Debit Card</span>
+          {paymentMethod === "card" && (
+            <div className="card-inputs">
+              <input
+                type="text"
+                placeholder="Card Number"
+                value={cardNumber}
+                onChange={(e) => setCardNumber(e.target.value)}
+              />
+              <div className="card-row">
+                <input
+                  type="text"
+                  placeholder="MM/YY"
+                  value={expiry}
+                  onChange={(e) => setExpiry(e.target.value)}
+                />
+                <input
+                  type="text"
+                  placeholder="CVV"
+                  value={cvv}
+                  onChange={(e) => setCvv(e.target.value)}
+                />
+              </div>
+            </div>
+          )}
+        </div>
 
-
+        <button className="pay-btn" onClick={handlePayment}>
+          Pay ₹199
+        </button>
       </div>
     </div>
   );
 }
 
 export default Buy;
+
 
 
 

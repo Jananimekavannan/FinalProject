@@ -1,93 +1,88 @@
-.buy-hero {
-  min-height: 100vh;
-  background: #000000;
+body {
+  background-color: #fd95ff;
   color: white;
-  display: flex;
-  align-items: center;
-  padding: 60px;
 }
 
-.buy-content {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  width: 100%;
+.buy-container {
+  max-width: 400px;
+  margin: 80px auto;
+  padding: 20px;
 }
 
-.buy-text {
-  max-width: 520px;
-}
-
-.buy-text h1 {
-  font-size: 64px;
-  font-weight: 900;
-  margin-bottom: 20px;
-}
-
-.buy-text p {
-  font-size: 18px;
-  color: #b3b3b3;
+.checkout-title {
+  text-align: center;
   margin-bottom: 30px;
-}
-
-.buy-buttons {
-  display: flex;
-  gap: 16px;
-  margin-bottom: 20px;
-}
-
-.primary-btn {
-  background: #fd95ff;
-  color: black;
-  border: none;
-  padding: 14px 32px;
-  border-radius: 999px;
-  font-size: 16px;
+  font-size: 24px;
   font-weight: bold;
-  cursor: pointer;
+  color: #000000;
 }
 
-.primary-btn:hover {
-  transform: scale(1.05);
+.payment-card {
+  background-color: #000000;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.5);
 }
 
-.secondary-btn {
-  background: transparent;
-  color: white;
-  border: 1px solid #777;
-  padding: 14px 28px;
-  border-radius: 999px;
-  font-size: 16px;
-  cursor: pointer;
-}
-
-.secondary-btn:hover {
-  border-color: white;
-}
-
-.note {
-  color: #777;
-  font-size: 13px;
-}
-
-.buy-art {
-  position: relative;
-}
-
-.circle {
-  width: 420px;
-  height: 420px;
-  border-radius: 50%;
+.payment-option {
   display: flex;
-  align-items: center;
-  justify-content: center;
+  flex-direction: column;
+  padding: 15px;
+  border: 2px solid #333;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  cursor: pointer;
+  transition: all 0.2s;
 }
 
-.circle img {
-  width: 360px;
-  height: 360px;
-  border-radius:50%;
-  object-fit: cover;
-  box-shadow: 0 0 40px rgb(250, 137, 252); 
+.payment-option.active {
+  border-color:#fd95ff;
+  background-color: #272727;
 }
 
+.payment-option input[type="radio"] {
+  margin-right: 10px;
+  accent-color: #fd95ff;
+}
+
+.payment-option span {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.upi-input,.card-inputs input {
+  margin-top: 10px;
+  padding: 10px;
+  width: 90%;
+  border-radius: 8px;
+  border: none;
+  background-color: #333;
+  color: rgb(255, 235, 235);
+}
+
+.card-row {
+  display: flex;
+  gap: 10px;
+}
+
+.card-row input {
+  flex: 1;
+}
+
+.pay-btn {
+  width: 100%;
+  padding: 12px;
+  margin-top: 20px;
+  background-color:#fd95ff;
+  color: black;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background 0.2s;
+}
+
+.pay-btn:hover {
+  background-color: #ff8cf7;
+}

@@ -9,12 +9,6 @@ function ArtistsSection() {
         <h2>Popular artists</h2>
         <span>Show all</span>
       </div>
-
-      <div className="artists-row">
-        {artists.map((artist) => (
-          <ArtistCard key={artist.id} artist={artist} />
-        ))}
-      </div>
     </div>
   );
 }

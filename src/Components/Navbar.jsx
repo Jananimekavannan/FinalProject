@@ -2,7 +2,15 @@ import logo from "../assets/images/image1.png";
 import logo1 from "../assets/images/image2.png";
 import { Link } from "react-router-dom";
 import "./Navbar.css";
+import { useEffect, useState } from "react";
 function Navbar() {
+  const[search,setsearch]=useState("");
+  const[song,setsong]=useState("");
+  const[result,setresult]=useState("");
+  useEffect
+  {
+    
+  }  
   return (
     <nav className="spotify-navbar">
       <div className="nav-left">
@@ -11,9 +19,8 @@ function Navbar() {
         
 
         <div className="search-box">
-            {/* <i class="fa-solid fa-magnifying-glass"></i>*/}
-            {/* <i class="fa-solid fa-magnifying-glass"></i> */}
-            <i class="fa-brands fa-searchengin"></i> 
+            
+            <i className="fa-brands fa-searchengin"></i> 
           <input
             type="text"
             placeholder="What do you want to play?" 
@@ -22,13 +29,12 @@ function Navbar() {
       </div>
 
       <div className="nav-right">
-        <Link to="/">Premium</Link>
-        <Link to="/">Support</Link>
-        <Link to="/">Download</Link>
+        <Link to="/premium">Premium</Link>
+        <Link to="/support">Support</Link>
+        <Link to="/download">Download</Link>
 
         <span className="divider">|</span>
 
-        <Link to="/">Install App</Link>
         <Link to="/signin">Sign up</Link>
         <Link to="/login" className="login-btn">
           Log in

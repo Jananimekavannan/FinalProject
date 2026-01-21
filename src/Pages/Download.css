@@ -1,0 +1,83 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.download-page {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  background: #000;
+}
+.download-hero {
+  height: calc(100vh - 70px);
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* .overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    rgba(253, 149, 255, 0.85)
+    rgba(253, 149, 255, 0.65),
+  );
+} */
+.hero-content {
+  position: relative;
+  text-align: center;
+  max-width: 700px;
+  padding: 20px;
+}
+
+.hero-content h1 {
+  font-size: 52px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #fd95ff;
+}
+
+.hero-content p {
+  font-size: 20px;
+  opacity: 0.9;
+  margin-bottom: 35px;
+  color: #fd95ff;
+}
+.store-btn {
+  background: #fd95ff;
+  border: none;
+  padding: 16px 28px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 50px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.store-btn:hover {
+  background: #fd95ff;
+  transform: scale(1.05);
+}
+
+.store-icon {
+  font-size: 18px;
+}
+
+.direct-link {
+  display: block;
+  margin-top: 20px;
+  font-size: 14px;
+  color:#fd95ff;
+  opacity: 0.85;
+  text-decoration: underline;
+}
+
+.direct-link:hover {
+  opacity: 1;
+}
